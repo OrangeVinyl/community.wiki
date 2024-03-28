@@ -4,7 +4,7 @@
 ### 도메인 
 ---
 <details>
-<summary>TEST-001</summary>
+<summary>TEST-001 [간단한 설명]</summary>
 <div markdown="1">
 - request
 <br/>
